@@ -1,10 +1,9 @@
 <div align="center">
 
 # Hey, I'm Yash 👋
-![IIT Bombay](https://img.shields.io/badge/AI%2FML_Intern-%40_IIT_Bombay-58A6FF?style=flat-square)
-![CSBS](https://img.shields.io/badge/CSBS-Undergrad-2EA043?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Backend_%26_Systems-6E40C9?style=flat-square)
-![Exploring](https://img.shields.io/badge/Exploring-LLMs_%26_RAG-F78166?style=flat-square)/>
+<div align="center">
+  <img src="./terminal.svg" alt="Yash Jadhav Terminal" width="780" />
+</div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jadhav-yash-61b7a0281)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jadhavyash8039@gmail.com)
